@@ -1,0 +1,3 @@
+Aadmin1,123456,user,Admin,User,admin1@example.com
+Aadmin2,123456,driver,Driver,Admin,driver1@example.com
+Aadmin3,123456,admin,System,Admin,admin3@example.com

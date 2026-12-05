@@ -1,13 +1,20 @@
-import { Link, useLocation } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
+import { useAuth } from '../context/AuthContext.jsx'
 
 export function Layout({ children }) {
   const location = useLocation()
+  const navigate = useNavigate()
+  const { user, isAuthenticated, logout } = useAuth()
 
-  const navItems = [
-    { path: '/user', label: 'User' },
-    { path: '/driver', label: 'Driver' },
-    { path: '/admin', label: 'Admin' }
+  const allNavItems = [
+    { path: '/user', label: 'User', role: 'user' },
+    { path: '/driver', label: 'Driver', role: 'driver' },
+    { path: '/admin', label: 'Admin', role: 'admin' }
   ]
+
+  const navItems = isAuthenticated && user
+    ? allNavItems.filter(item => item.role === user.role)
+    : allNavItems
 
   return (
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
@@ -38,6 +45,24 @@ export function Layout({ children }) {
                 </Link>
               </li>
             ))}
+            {isAuthenticated && user && (
+              <li>
+                <button
+                  onClick={() => { logout(); navigate('/login') }}
+                  style={{
+                    background: 'transparent',
+                    color: 'white',
+                    border: '1px solid white',
+                    borderRadius: '4px',
+                    padding: '0.5rem 1rem',
+                    fontSize: '0.875rem',
+                    cursor: 'pointer'
+                  }}
+                >
+                  Logout
+                </button>
+              </li>
+            )}
           </ul>
         </nav>
       </header>
