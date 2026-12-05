@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Update the simple dashboard file with current job state
+
+# Read job.json to get job details
+if ! [ -f "$1" ]; then
+  echo "Usage: $0 <job_json_path>"
+  exit 1
+fi
+
+JOB_JSON="$1"
+
+# Extract job id, issue, stage, round
+ID=$(grep -o '"id": "[^"]*"' "$JOB_JSON" | cut -d'"' -f4)
+ISSUE=$(grep -o '"issue": [0-9]*' "$JOB_JSON" | cut -d':' -f2)
+STAGE=$(grep -o '"stage": "[^"]*"' "$JOB_JSON" | cut -d'"' -f4)
+ROUND=$(grep -o '"round": [0-9]*' "$JOB_JSON" | cut -d':' -f2)
+
+# Build status line
+echo "Job $ID (Issue #$ISSUE): $STAGE (round $ROUND)" > factory/dashboard.txt
+
+# Also append timestamp
+DATE=$(date '+%Y-%m-%d %H:%M:%S')
+
+echo "Last updated: $DATE" >> factory/dashboard.txt
+
+# Make dashboard file readable
+chmod 644 factory/dashboard.txt

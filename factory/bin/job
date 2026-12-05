@@ -77,7 +77,7 @@ def run(cmd, cwd=REPO, check=True):
 
 
 def gh(*args):
-    return run(["gh", *args]).stdout
+    return run(["/Users/nicob/.local/bin/gh", *args]).stdout
 
 
 def gh_json(*args):

@@ -1,0 +1,29 @@
+{
+  "id": "003-login-button",
+  "issue": 9,
+  "title": "Login button",
+  "issue_url": "https://github.com/nbuju7/AtacosBookingApp/issues/9",
+  "pr": null,
+  "pr_url": null,
+  "branch": "factory/003-login-button",
+  "worktree": "/Users/nicob/AI_PROJECTS/AtacosBookingApp/.worktrees/003-login-button",
+  "stage": "build",
+  "round": 1,
+  "round_limit": 3,
+  "intake": {
+    "decision": "ACCEPT",
+    "rescoped": false,
+    "risk": "medium",
+    "surfaces": []
+  },
+  "agents": {
+    "reviewers": {
+      "code": "haiku"
+    }
+  },
+  "gate": null,
+  "reviews": {},
+  "cost_usd": 0.31,
+  "started": "2026-12-05T12:14:23Z",
+  "ended": null
+}

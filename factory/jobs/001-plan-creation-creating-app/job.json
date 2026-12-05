@@ -1,0 +1,25 @@
+{
+  "id": "001-plan-creation-creating-app",
+  "issue": 1,
+  "title": "Plan Creation: Creating App for Airport Taxi",
+  "issue_url": "https://github.com/nbuju7/AtacosBookingApp/issues/1",
+  "pr": null,
+  "pr_url": null,
+  "branch": "factory/001-plan-creation-creating-app",
+  "worktree": "/Users/nicob/AI_PROJECTS/AtacosBookingApp/.worktrees/001-plan-creation-creating-app",
+  "stage": "rejected",
+  "round": 0,
+  "round_limit": 3,
+  "intake": {
+    "decision": "REJECT",
+    "rescoped": false,
+    "risk": null,
+    "surfaces": []
+  },
+  "agents": null,
+  "gate": null,
+  "reviews": {},
+  "cost_usd": 0.45,
+  "started": "2026-12-04T22:21:22Z",
+  "ended": "2026-12-04T22:35:38Z"
+}

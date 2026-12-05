@@ -1,0 +1,31 @@
+{
+  "id": "002-create-an-application",
+  "issue": 2,
+  "title": "Create an application",
+  "issue_url": "https://github.com/nbuju7/AtacosBookingApp/issues/2",
+  "pr": 3,
+  "pr_url": "https://github.com/nbuju7/AtacosBookingApp/pull/3",
+  "branch": "factory/002-create-an-application",
+  "worktree": "/Users/nicob/AI_PROJECTS/AtacosBookingApp/.worktrees/002-create-an-application",
+  "stage": "merged",
+  "round": 1,
+  "round_limit": 3,
+  "intake": {
+    "decision": "ACCEPT",
+    "rescoped": false,
+    "risk": "medium",
+    "surfaces": []
+  },
+  "agents": {
+    "reviewers": {
+      "code": "sonnet"
+    }
+  },
+  "gate": "PASS",
+  "reviews": {
+    "code": "PASS"
+  },
+  "cost_usd": 0.93,
+  "started": "2026-12-04T22:52:11Z",
+  "ended": "2026-12-05T08:19:46Z"
+}
